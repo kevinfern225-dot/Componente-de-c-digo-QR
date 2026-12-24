@@ -29,7 +29,7 @@ img {
     display: block;
     max-width: 100%;
     border-radius: 10px;
-    margin-bottom: 16px;
+    margin-bottom: 22px;
 }
 
 p {
@@ -39,7 +39,7 @@ p {
     color: hsl(216, 15%, 48%);
     letter-spacing: 0.2px;
     padding-inline: 14px;
-    margin-bottom: 14px;
+    margin-bottom: 20px;
     line-height: 1.4;
 }
 
